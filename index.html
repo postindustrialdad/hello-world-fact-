@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="One curious fact, every day.">
+  <title>Today's Little Wonder — A Fact a Day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Today's Little Wonder home"><span class="brand-mark">✳</span> little wonder</a>
+      <span class="edition">THE DAILY CURIOSITY</span>
+    </header>
+
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="live-dot"></span> A SMALL DOSE OF AMAZING</p>
+      <h1 id="page-title">The world is<br><em>full of wonders.</em></h1>
+      <p class="intro">A fresh little fact to make you pause, smile, and see things differently.</p>
+
+      <article class="fact-card" aria-live="polite">
+        <div class="card-topline">
+          <span class="fact-label">YOUR FACT FOR TODAY</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </div>
+        <p class="fact-number" id="fact-number">NO. 001</p>
+        <h2 id="fact-text">Loading today's wonder…</h2>
+        <div class="card-bottom">
+          <span class="category" id="fact-category">DID YOU KNOW?</span>
+          <span class="fact-date" id="fact-date"></span>
+        </div>
+      </article>
+
+      <button class="another-button" id="another-fact" type="button">
+        Surprise me with another <span aria-hidden="true">↗</span>
+      </button>
+      <p class="button-note">Your daily fact changes automatically. The button is for curious minds.</p>
+    </section>
+
+    <footer class="footer">
+      <span>STAY CURIOUS.</span>
+      <span>MADE FOR THE WONDER OF IT ALL <span class="heart">♥</span></span>
+    </footer>
+  </main>
+</body>
+</html>
